@@ -2,25 +2,23 @@
 
 :root {
   color-scheme: dark;
-  --bg-canvas: #09090b;
-  --bg-surface: #111113;
-  --bg-elevated: #18181b;
-  --border-subtle: #27272a;
-  --text-primary: #ffffff;
-  --text-muted: #a1a1aa;
+  --bg-canvas: #000000;
+  --bg-surface: #0a0a0c;
+  --bg-elevated: #141417;
+  --border-subtle: #222226;
+  --border-hover: #3f3f46;
+  --text-primary: #fafafa;
+  --text-muted: #8a8a93;
 }
 
 body {
   background-color: var(--bg-canvas) !important;
   color: var(--text-primary) !important;
-  font-family:
-    "Inter",
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
+/* Surfaces */
 .bg-white,
 .bg-slate-50,
 .bg-gray-50 {
@@ -33,12 +31,22 @@ body {
   background-color: var(--bg-elevated) !important;
 }
 
+/* Sidebar */
 aside,
 nav {
-  background-color: #050507 !important;
+  background-color: #050506 !important;
   border-color: var(--border-subtle) !important;
 }
 
+aside a,
+aside button {
+  border-radius: 4px !important;
+  font-size: 13px !important;
+  letter-spacing: -0.01em;
+  transition: all 140ms ease;
+}
+
+/* Sharp Render-style cards & borders */
 [class*="border-slate-"],
 [class*="border-gray-"] {
   border-color: var(--border-subtle) !important;
@@ -48,9 +56,22 @@ nav {
   box-shadow: none !important;
 }
 
+[class*="rounded-lg"],
 [class*="rounded-xl"],
 [class*="rounded-2xl"] {
-  border-radius: 6px !important;
+  border-radius: 4px !important;
+}
+
+/* Subtle card hover highlight */
+.bg-white.border:hover {
+  border-color: var(--border-hover) !important;
+  transition: border-color 150ms ease;
+}
+
+/* Typography */
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+  font-weight: 600 !important;
 }
 
 .text-slate-900,
@@ -67,29 +88,75 @@ nav {
   color: var(--text-muted) !important;
 }
 
+/* Buttons — sharp, high-contrast, tactile */
+button {
+  border-radius: 4px !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 80ms ease !important;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Primary action buttons -> crisp white on black */
 .bg-indigo-600,
 .bg-blue-600,
 .bg-violet-600,
-.bg-purple-600 {
+.bg-purple-600,
+.bg-indigo-500,
+.bg-blue-500 {
   background-color: #ffffff !important;
-  color: #09090b !important;
+  color: #000000 !important;
+  border: 1px solid #ffffff !important;
   font-weight: 600 !important;
 }
 
 .bg-indigo-600:hover,
 .bg-blue-600:hover,
 .bg-violet-600:hover,
-.bg-purple-600:hover {
-  background-color: #e4e4e7 !important;
+.bg-purple-600:hover,
+.bg-indigo-500:hover,
+.bg-blue-500:hover {
+  background-color: #d4d4d8 !important;
+  border-color: #d4d4d8 !important;
 }
 
+/* Secondary / outline buttons */
+button.bg-white,
+button.bg-slate-100,
+button.bg-gray-100 {
+  background-color: #111114 !important;
+  color: #fafafa !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+button.bg-white:hover,
+button.bg-slate-100:hover,
+button.bg-gray-100:hover {
+  background-color: #1c1c21 !important;
+  border-color: var(--border-hover) !important;
+}
+
+/* Status pills -> muted monochrome/minimal dark badges */
+[class*="rounded-full"] {
+  border-radius: 3px !important;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px !important;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--border-subtle);
+}
+
+/* Inputs & selects */
 input,
 select,
 textarea {
-  background-color: var(--bg-canvas) !important;
+  background-color: #050506 !important;
   border: 1px solid var(--border-subtle) !important;
   color: var(--text-primary) !important;
   border-radius: 4px !important;
+  font-size: 13px !important;
 }
 
 input:focus,
@@ -99,13 +166,15 @@ textarea:focus {
   outline: none !important;
 }
 
+/* Tables */
 thead,
 th {
-  background-color: #0c0c0e !important;
+  background-color: #070709 !important;
   color: var(--text-muted) !important;
   border-bottom: 1px solid var(--border-subtle) !important;
-  font-size: 11px;
-  letter-spacing: 0.06em;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px !important;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
@@ -114,7 +183,7 @@ tbody tr {
 }
 
 tbody tr:hover {
-  background-color: var(--bg-elevated) !important;
+  background-color: #111114 !important;
 }
 
 td,
@@ -123,6 +192,5 @@ td,
   font-variant-numeric: tabular-nums;
 }
 
-.font-mono {
-  font-family: "JetBrains Mono", monospace;
-}
+/* Minimal dark scrollbar */
+::-webkit-scrollbar {
