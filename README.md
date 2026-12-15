@@ -25,6 +25,8 @@ The platform provides a unified interface to manage employees, track IT assets, 
 
 The application uses a **React frontend, FastAPI backend, and PostgreSQL database**, with REST APIs connecting the different components.
 
+LIVE AT : https://payassured-managment-system-1.onrender.com
+
 ---
 
 ## 2. Key Features
