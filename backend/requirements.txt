@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pydantic[email]
+python-dotenv
+python-dateutil
+tzdata
+pytest
+httpx
