@@ -1,11 +1,128 @@
 @import "tailwindcss";
 
+:root {
+  color-scheme: dark;
+  --bg-canvas: #09090b;
+  --bg-surface: #111113;
+  --bg-elevated: #18181b;
+  --border-subtle: #27272a;
+  --text-primary: #ffffff;
+  --text-muted: #a1a1aa;
+}
+
 body {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--bg-canvas) !important;
+  color: var(--text-primary) !important;
   font-family:
     "Inter",
     system-ui,
     -apple-system,
     sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-white,
+.bg-slate-50,
+.bg-gray-50 {
+  background-color: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+}
+
+.bg-slate-100,
+.bg-gray-100 {
+  background-color: var(--bg-elevated) !important;
+}
+
+aside,
+nav {
+  background-color: #050507 !important;
+  border-color: var(--border-subtle) !important;
+}
+
+[class*="border-slate-"],
+[class*="border-gray-"] {
+  border-color: var(--border-subtle) !important;
+}
+
+[class*="shadow-"] {
+  box-shadow: none !important;
+}
+
+[class*="rounded-xl"],
+[class*="rounded-2xl"] {
+  border-radius: 6px !important;
+}
+
+.text-slate-900,
+.text-gray-900,
+.text-slate-800,
+.text-gray-800 {
+  color: var(--text-primary) !important;
+}
+
+.text-slate-600,
+.text-slate-500,
+.text-gray-600,
+.text-gray-500 {
+  color: var(--text-muted) !important;
+}
+
+.bg-indigo-600,
+.bg-blue-600,
+.bg-violet-600,
+.bg-purple-600 {
+  background-color: #ffffff !important;
+  color: #09090b !important;
+  font-weight: 600 !important;
+}
+
+.bg-indigo-600:hover,
+.bg-blue-600:hover,
+.bg-violet-600:hover,
+.bg-purple-600:hover {
+  background-color: #e4e4e7 !important;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--bg-canvas) !important;
+  border: 1px solid var(--border-subtle) !important;
+  color: var(--text-primary) !important;
+  border-radius: 4px !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #ffffff !important;
+  outline: none !important;
+}
+
+thead,
+th {
+  background-color: #0c0c0e !important;
+  color: var(--text-muted) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+tbody tr:hover {
+  background-color: var(--bg-elevated) !important;
+}
+
+td,
+.font-mono,
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
 }
