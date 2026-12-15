@@ -14,11 +14,14 @@
 body {
   background-color: var(--bg-canvas) !important;
   color: var(--text-primary) !important;
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Surfaces */
 .bg-white,
 .bg-slate-50,
 .bg-gray-50 {
@@ -31,7 +34,6 @@ body {
   background-color: var(--bg-elevated) !important;
 }
 
-/* Sidebar */
 aside,
 nav {
   background-color: #050506 !important;
@@ -46,7 +48,6 @@ aside button {
   transition: all 140ms ease;
 }
 
-/* Sharp Render-style cards & borders */
 [class*="border-slate-"],
 [class*="border-gray-"] {
   border-color: var(--border-subtle) !important;
@@ -62,14 +63,14 @@ aside button {
   border-radius: 4px !important;
 }
 
-/* Subtle card hover highlight */
 .bg-white.border:hover {
   border-color: var(--border-hover) !important;
   transition: border-color 150ms ease;
 }
 
-/* Typography */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   letter-spacing: -0.025em;
   font-weight: 600 !important;
 }
@@ -88,19 +89,20 @@ h1, h2, h3 {
   color: var(--text-muted) !important;
 }
 
-/* Buttons — sharp, high-contrast, tactile */
 button {
   border-radius: 4px !important;
   font-weight: 500 !important;
   letter-spacing: -0.01em;
-  transition: background-color 140ms ease, border-color 140ms ease, transform 80ms ease !important;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    transform 80ms ease !important;
 }
 
 button:active {
   transform: scale(0.98);
 }
 
-/* Primary action buttons -> crisp white on black */
 .bg-indigo-600,
 .bg-blue-600,
 .bg-violet-600,
@@ -123,7 +125,6 @@ button:active {
   border-color: #d4d4d8 !important;
 }
 
-/* Secondary / outline buttons */
 button.bg-white,
 button.bg-slate-100,
 button.bg-gray-100 {
@@ -139,7 +140,6 @@ button.bg-gray-100:hover {
   border-color: var(--border-hover) !important;
 }
 
-/* Status pills -> muted monochrome/minimal dark badges */
 [class*="rounded-full"] {
   border-radius: 3px !important;
   font-family: "JetBrains Mono", monospace;
@@ -148,7 +148,6 @@ button.bg-gray-100:hover {
   border: 1px solid var(--border-subtle);
 }
 
-/* Inputs & selects */
 input,
 select,
 textarea {
@@ -166,7 +165,6 @@ textarea:focus {
   outline: none !important;
 }
 
-/* Tables */
 thead,
 th {
   background-color: #070709 !important;
@@ -192,5 +190,20 @@ td,
   font-variant-numeric: tabular-nums;
 }
 
-/* Minimal dark scrollbar */
-::-webkit-scrollbar {
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
